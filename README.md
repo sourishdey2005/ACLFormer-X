@@ -1,4 +1,3 @@
-```markdown
 # ACLFormer-X: 2.5D ROI-Guided Transformer Ensemble for Automated ACL Injury Screening from Volumetric Knee MRI
 
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.10.0%2B-EE4C2C?logo=pytorch&logoColor=white)](https://pytorch.org/)
