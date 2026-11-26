@@ -20,6 +20,8 @@ By combining an **ImageNet-pretrained EfficientNet-B0** slice feature extractor 
 - **Clinical Safety & Imbalance Mitigation:** Addresses the **3.04:1** healthy-to-injury class imbalance using Asymmetric Binary Focal Loss ($\alpha = 0.75, \gamma = 2.0$), label smoothing ($\epsilon = 0.05$), and validation-calibrated thresholding ($\tau = 0.425$) constrained by a clinical recall floor ($\text{Recall} \ge 55\%$).
 - **Deployment-Ready Latency:** Achieves **180–250 ms per volume** (< 0.3s) for full 21-pass ensemble + TTA inference on a single NVIDIA Tesla T4 (16 GB VRAM), outputting calibrated probabilities, epistemic uncertainty (`Var(p)`), and PACS/DICOM SR-ready artifacts.
 
+<img width="1024" height="572" alt="Architecture" src="https://github.com/user-attachments/assets/523e41ea-ba08-4bf1-b3ef-424911ab8171" />
+
 ---
 
 ## Hold-Out Test Set Performance ($\tau = 0.425$, $N = 183$)
