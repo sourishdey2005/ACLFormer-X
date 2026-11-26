@@ -277,6 +277,4 @@ python scripts/evaluate.py \
 * **Dataset:** Ivan Štajduhar et al. for releasing the public volumetric KneeMRI dataset and expert ACL annotations.
 * **Compute:** Experiments were executed using PyTorch Automatic Mixed Precision on NVIDIA Tesla T4 GPUs.
 
-```
 
-```
